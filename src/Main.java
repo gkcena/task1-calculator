@@ -27,7 +27,7 @@ public class Main {
 
             choice = scanner.nextInt();
 
-            // Invalid choice kontrolü
+            // Invalid choice 
             if (choice < 0 || choice > 9) {
                 System.out.println("Invalid choice. Please try again.\n");
                 continue;
@@ -51,7 +51,6 @@ public class Main {
                 num2 = scanner.nextDouble();
             }
 
-            // İşlemler
             switch (choice) {
 
                 case 1:
@@ -68,7 +67,7 @@ public class Main {
 
                 case 4:
                     if (num2 == 0) {
-                        System.out.println("Cannot divide by zero!");
+                        System.out.println("Cannot divide by 0");
                     } else {
                         System.out.println("Result: " + (num1 / num2));
                     }
@@ -76,7 +75,7 @@ public class Main {
 
                 case 5:
                     if (num1 < 0) {
-                        System.out.println("Cannot calculate square root of a negative number!");
+                        System.out.println("Cannot calculate square root of a negative number");
                     } else {
                         System.out.println("Result: " + Math.sqrt(num1));
                     }
@@ -92,7 +91,7 @@ public class Main {
 
                 case 8:
                     if (num1 < 0) {
-                        System.out.println("Factorial is not defined for negative numbers!");
+                        System.out.println("Negative numbers do not have a factorial");
                     } else {
                         int a = 1;
                         for (int i = 1; i <= num1; i++) {
